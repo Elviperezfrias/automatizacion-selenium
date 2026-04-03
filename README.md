@@ -2,34 +2,34 @@
 
 Proyecto de automatización de pruebas de login y CRUD de empleados usando Selenium con Python.
 
-## 📋 Características
+##  Características
 
-- ✅ Pruebas de login exitoso
-- ✅ Pruebas de login incorrecto
-- ✅ Validación de campos vacíos
-- ✅ CRUD de empleados (Crear, Leer, Actualizar, Eliminar)
-- ✅ Reporte HTML interactivo con imágenes
+- Pruebas de login exitoso
+- Pruebas de login incorrecto
+- Validación de campos vacíos
+- CRUD de empleados (Crear, Leer, Actualizar, Eliminar)
+- Reporte HTML interactivo con imágenes
 
-## 🛠️ Requisitos
+## Requisitos
 
 - Python 3.8+
 - Selenium
 - pytest
 - Chrome/Firefox
 
-## 📦 Instalación
+##  Instalación
 
 ```bash
 pip install selenium pytest
 ```
 
-## 🚀 Ejecutar pruebas
+##  Ejecutar pruebas
 
 ```bash
 pytest tests/
 ```
 
-## 📊 Generar reporte
+##  Generar reporte
 
 ```bash
 python generar_reporte_v3_corregido.py
@@ -37,7 +37,7 @@ python generar_reporte_v3_corregido.py
 
 Abre `reporte.html` en tu navegador.
 
-## 📸 Capturas de pantalla
+##  Capturas de pantalla
 
 - Login exitoso
 - Crear empleado
